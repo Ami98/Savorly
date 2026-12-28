@@ -4,7 +4,7 @@
   "description": "",
   "scripts": {
     "start": "parcel src/index.html src/search.html src/favourites.html src/recipe.html src/recipes.html src/login.html src/my-account.html",
-    "build": "npx parcel build src/index.html src/search.html src/favourites.html src/recipe.html src/recipes.html src/login.html src/my-account"
+    "build": "node ./node_modules/parcel/lib/bin.js build src/index.html src/search.html src/favourites.html src/recipe.html src/recipes.html src/login.html src/my-account.html"
   },
   "keywords": [],
   "author": "",
