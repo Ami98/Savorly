@@ -1,0 +1,123 @@
+<!DOCTYPE html><html lang="en"><head><script type="importmap">{"imports":{"16sQm":"/chocolate-brownies.aa662ce8.jpg","1cenE":"/greek-salad.e475c549.jpg","292Js":"/footer.4e64e855.txt","3X6p9":"/mango-smoothie.a788accf.jpg","3dtpK":"/garlic-butter-noodles.47b6554b.jpg","4tvke":"/creamy-mushroom-risotto.35c76906.jpg","5W9Z8":"/paneer-butter-masala.bac211a7.jpg","5xwCe":"/banana-oat-cookies.ac75a54a.jpg","6cPlq":"/vegetable-fried-rice.e3e5d448.jpg","881Fq":"/strawberry-cheesecake.5c12e507.jpg","8fyWi":"/creamy-garlic-mushroom-pasta.f59fe961.jpg","8iKgL":"/chickpea-buddha-bowl.8f010867.jpg","b79Z3":"/fresh-avocado-toast.97fbb337.jpg","dEyjq":"/margherita-pizza.1acb9187.jpg","drnif":"/roasted-vegetable-bowl.9104e7b0.jpg","ezf46":"/lemon-herb-grilled-chicken.b85a2fb6.jpg","flGqe":"/classic-pancakes.0c232cdc.jpg","iGvOB":"/creamy-tomato-soup.fdef5d08.jpg","j44Zj":"/masala-dosa.99a5bd44.jpg","lN0gM":"/header.0319643d.txt","lTPsM":"/vegetable-sandwich.5a09fb5a.jpg","lbOKF":"/greek-yogurt.c4a0aa4e.jpg"}}</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore delicious recipes for every occasion at Savorly.">
+    <title>All Recipes | Savorly</title>
+    <link rel="stylesheet" href="/Savorly.c52227f7.css">
+    <script type="module" src="/recipes.3052eed7.js"></script>
+    <script type="module" src="/recipes.0d7d757e.js"></script>
+  </head>
+
+  <body>
+    <!-- Shared header -->
+    <div id="header-container"></div>
+    <div id="app">
+      <main id="main-content">
+        <section class="all-recipes">
+          <!-- Page Introduction -->
+          <div class="all-recipes__hero">
+            <div class="container">
+              <span class="all-recipes__eyebrow"> OUR RECIPE COLLECTION </span>
+              <h1>Discover All Recipes</h1>
+              <p>
+                Find something delicious to make, whether you're cooking for
+                yourself, your family, or a special occasion.
+              </p>
+            </div>
+          </div>
+
+          <!-- Recipe Listing -->
+          <!-- Recipe Listing -->
+          <div class="container">
+            <div class="all-recipes__content" id="all-recipes-content">
+              <!-- Left Sidebar -->
+              <aside class="all-recipes__sidebar">
+                <h2>Find Recipes</h2>
+
+                <!-- Search Form -->
+                <form class="all-recipes__search" id="all-recipes-search-form">
+                  <label for="all-recipes-search">Search Recipes</label>
+
+                  <div class="all-recipes__search-field">
+                    <input type="search" id="all-recipes-search" placeholder="Search recipes..." autocomplete="off">
+                  </div>
+                </form>
+
+                <!-- Category Filter -->
+                <div class="all-recipes__filter">
+                  <button type="button" class="all-recipes__filter-toggle" id="category-filter-toggle" aria-expanded="false" aria-controls="category-filter-options">
+                    <span>Filter by Category</span>
+                    <span class="filter-arrow" aria-hidden="true"></span>
+                  </button>
+
+                  <div class="all-recipes__filter-options" id="category-filter-options" hidden="">
+                    <div id="category-checkboxes">
+                      <!-- Category checkboxes will be generated using JavaScript -->
+                    </div>
+
+                    <button type="button" class="clear-category-filters" id="clear-category-filters">
+                      Clear filters
+                    </button>
+                  </div>
+                </div>
+              </aside>
+
+              <!-- Right Recipe Content -->
+              <div class="all-recipes__results">
+                <div class="all-recipes__results-header">
+                  <p id="recipes-results-count" aria-live="polite">
+                    Explore our collection
+                  </p>
+
+                  <div class="all-recipes__sort">
+                    <label for="sort-recipes">Sort by:</label>
+
+                    <select id="sort-recipes">
+                      <option value="default">Default</option>
+                      <option value="name-asc">Name: A to Z</option>
+                      <option value="name-desc">Name: Z to A</option>
+                      <option value="time-asc">
+                        Cooking Time: Low to High
+                      </option>
+                      <option value="time-desc">
+                        Cooking Time: High to Low
+                      </option>
+                    </select>
+                  </div>
+                </div>
+
+                <!-- Recipes rendered by JavaScript -->
+                <div id="all-recipes-container"></div>
+
+                <!-- Load More Button -->
+                <div class="all-recipes__load-more">
+                  <button type="button" id="load-more-recipes">
+                    Load More Recipes
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- Quick View Modal -->
+        <div class="quick-view-modal" id="quick-view-modal" aria-hidden="true" hidden="">
+          <div class="quick-view-modal__overlay" data-close-modal=""></div>
+
+          <div class="quick-view-modal__content" role="dialog" aria-modal="true" aria-labelledby="quick-view-title" tabindex="-1">
+            <button type="button" class="quick-view-modal__close" aria-label="Close quick view" data-close-modal="">
+              ×
+            </button>
+
+            <div id="quick-view-content">
+              <!-- Recipe details will be inserted here using JavaScript -->
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <!-- Shared footer -->
+    <div id="footer-container"></div>
+  
+
+</body></html>

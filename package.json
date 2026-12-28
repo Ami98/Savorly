@@ -1,0 +1,24 @@
+{
+  "name": "savorly",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "start": "parcel src/index.html src/search.html src/favourites.html src/recipe.html src/recipes.html src/login.html src/my-account.html",
+    "build": "parcel build src/index.html src/search.html src/favourites.html src/recipe.html src/recipes.html src/login.html src/my-account.html"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@parcel/transformer-sass": "^2.16.4",
+    "parcel": "^2.16.4",
+    "sass": "^1.108.2"
+  },
+  "allowScripts": {
+    "@swc/core@1.16.30": true,
+    "@parcel/watcher@2.6.0": true,
+    "lmdb@2.8.5": true,
+    "msgpackr-extract@3.0.7": true
+  }
+}

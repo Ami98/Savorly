@@ -1,0 +1,589 @@
+@use "variables" as *;
+
+#header-container {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+.header {
+  width: 100%;
+  padding-block: 20px;
+
+  background: $color-background;
+
+  transition:
+    box-shadow 0.3s ease,
+    background 0.3s ease;
+
+  &--scrolled {
+    background: $color-white;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.07);
+  }
+
+  // Main header layout
+  &__inner {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    gap: 14px;
+  }
+
+  // Logo
+  &__logo {
+    font-family: $font-heading;
+    font-size: 34px;
+    font-weight: bold;
+    color: $color-green;
+    letter-spacing: -1.5px;
+    white-space: nowrap;
+    display: flex;
+    flex: auto;
+    display: flex;
+    flex: auto;
+
+    span {
+      color: $color-primary;
+    }
+  }
+
+  // Navigation
+  &__nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(18px, 2.5vw, 34px);
+  }
+
+  &__link {
+    position: relative;
+    font-size: 15px;
+    font-weight: 500;
+    color: $color-text;
+    transition: color 0.3s ease;
+
+    &:hover,
+    &--active {
+      color: $color-primary;
+    }
+
+    &:focus-visible {
+      outline: 2px solid $color-primary;
+      outline-offset: 5px;
+    }
+  }
+
+  // Search + CTA grouping
+  &__actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 14px;
+  }
+
+  // Search icon
+  &__search-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+
+    width: 42px;
+    height: 42px;
+
+    color: $color-green;
+    background: transparent;
+    border-radius: 50%;
+
+    transition:
+      color 0.3s ease,
+      background 0.3s ease;
+
+    &:hover {
+      color: $color-primary;
+      background: rgba(189, 105, 68, 0.08);
+    }
+
+    &:focus-visible {
+      outline: 2px solid $color-primary;
+      outline-offset: 3px;
+    }
+  }
+
+  // Browse Recipes button
+  &__button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+
+    padding: 13px 21px;
+    border-radius: 50px;
+
+    background: $color-primary;
+    color: $color-white;
+
+    font-size: 14px;
+    font-weight: 600;
+    white-space: nowrap;
+
+    transition: background 0.3s ease;
+
+    span {
+      transition: transform 0.3s ease;
+    }
+
+    &:hover {
+      background: $color-primary-dark;
+
+      span {
+        transform: translateX(3px);
+      }
+    }
+
+    &:focus-visible {
+      outline: 3px solid $color-green;
+      outline-offset: 4px;
+    }
+  }
+
+  // Search panel
+  &__search-panel {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    padding: 24px 0;
+
+    background: $color-white;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+  }
+
+  &__search-input {
+    width: 100%;
+    height: 54px;
+    padding: 0 18px;
+
+    border: 1px solid #e2ddd3;
+    border-radius: 8px;
+
+    background: $color-background;
+    color: $color-text;
+
+    font-family: $font-body;
+    font-size: 16px;
+
+    outline: none;
+
+    &:focus {
+      border-color: $color-primary;
+      box-shadow: 0 0 0 3px rgba(189, 105, 68, 0.12);
+    }
+  }
+
+  // Hamburger button — hidden on desktop
+  &__menu-toggle {
+    display: none;
+    width: 42px;
+    height: 42px;
+    padding: 9px;
+
+    background: transparent;
+    border-radius: 8px;
+
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+
+    span {
+      display: block;
+      width: 23px;
+      height: 2px;
+      background: $color-green;
+      border-radius: 2px;
+      transition:
+        transform 0.3s ease,
+        opacity 0.3s ease;
+    }
+
+    &:focus-visible {
+      outline: 2px solid $color-primary;
+      outline-offset: 3px;
+    }
+  }
+
+  &__menu-toggle--active {
+    span:nth-child(1) {
+      transform: translateY(7px) rotate(45deg);
+    }
+
+    span:nth-child(2) {
+      opacity: 0;
+    }
+
+    span:nth-child(3) {
+      transform: translateY(-7px) rotate(-45deg);
+    }
+  }
+  &__search-form {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  &__search-submit {
+    padding: 14px 22px;
+    background: $color-primary;
+    color: $color-white;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    white-space: nowrap;
+    transition: background 0.3s ease;
+
+    &:hover {
+      background: $color-primary-dark;
+    }
+  }
+  // Mobile CTA — hidden on desktop
+  &__mobile-button {
+    display: none;
+  }
+  &__favourites {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+
+    color: $color-text;
+    border: 1px solid rgba($color-text, 0.12);
+    border-radius: 50%;
+    background: transparent;
+
+    transition:
+      color 0.25s ease,
+      background-color 0.25s ease,
+      border-color 0.25s ease,
+      transform 0.25s ease;
+
+    &:hover {
+      color: $color-primary;
+      background-color: rgba($color-primary, 0.08);
+      border-color: rgba($color-primary, 0.3);
+      transform: translateY(-2px);
+    }
+
+    &:focus-visible {
+      outline: 2px solid $color-primary;
+      outline-offset: 4px;
+    }
+
+    svg {
+      display: block;
+      transition: transform 0.25s ease;
+    }
+
+    &:hover svg {
+      transform: scale(1.08);
+    }
+  }
+
+  &__favourites-count {
+    position: absolute;
+    top: -3px;
+    right: -4px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    min-width: 18px;
+    height: 18px;
+    padding: 0 4px;
+
+    color: $color-white;
+    background: $color-primary;
+    border: 2px solid $color-background;
+    border-radius: 50px;
+
+    font-size: 10px;
+    font-weight: 700;
+    line-height: 1;
+  }
+  // Favourites wrapper
+  &__favourites-wrap {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+
+    // Invisible bridge prevents dropdown closing while moving the mouse
+    &::after {
+      content: "";
+      position: absolute;
+      top: 100%;
+      right: 0;
+      width: 340px;
+      height: 14px;
+    }
+  }
+
+  // Dropdown panel
+  &__favourites-dropdown {
+    position: absolute;
+    top: calc(100% + 14px);
+    right: 0;
+    z-index: 1100;
+
+    width: 340px;
+    padding: 20px;
+
+    background: $color-white;
+    border: 1px solid rgba($color-text, 0.1);
+    border-radius: 14px;
+    box-shadow: 0 16px 40px rgba(41, 52, 43, 0.14);
+
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translateY(8px);
+
+    transition:
+      opacity 0.2s ease,
+      transform 0.2s ease,
+      visibility 0.2s ease;
+  }
+
+  // Show dropdown on hover or keyboard focus
+  &__favourites-wrap:hover &__favourites-dropdown,
+  &__favourites-wrap:focus-within &__favourites-dropdown {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateY(0);
+  }
+
+  // Dropdown heading
+  &__favourites-dropdown-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+
+    padding-bottom: 14px;
+    border-bottom: 1px solid rgba($color-text, 0.1);
+
+    h3 {
+      color: $color-text;
+      font-family: $font-heading;
+      font-size: 19px;
+      font-weight: 600;
+    }
+
+    span {
+      color: $color-text-light;
+      font-size: 12px;
+      white-space: nowrap;
+    }
+  }
+
+  // Recipe list
+  &__favourites-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: 16px 0;
+  }
+
+  // Individual recipe preview
+  &__favourite-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-width: 0;
+
+    img {
+      width: 58px;
+      height: 58px;
+      flex-shrink: 0;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+  }
+
+  // Recipe information
+  &__favourite-info {
+    min-width: 0;
+
+    h4 {
+      margin-bottom: 4px;
+      color: $color-text;
+      font-size: 13px;
+      font-weight: 600;
+      line-height: 1.4;
+    }
+
+    span {
+      color: $color-text-light;
+      font-size: 11px;
+    }
+  }
+
+  // Empty favourites message
+  &__favourites-empty {
+    padding: 12px 0;
+    color: $color-text-light;
+    font-size: 13px;
+    text-align: center;
+  }
+
+  // View all link
+  &__favourites-view-all {
+    display: block;
+    padding: 11px 14px;
+
+    color: $color-white;
+    background: $color-green;
+    border-radius: 7px;
+
+    font-size: 13px;
+    font-weight: 600;
+    text-align: center;
+
+    transition:
+      background-color 0.2s ease,
+      transform 0.2s ease;
+
+    &:hover {
+      background: $color-primary;
+      transform: translateY(-2px);
+    }
+
+    &:focus-visible {
+      outline: 2px solid $color-primary;
+      outline-offset: 3px;
+    }
+  }
+
+  // Account actions
+  &__account {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+  }
+
+  &__account-login,
+  &__account-link,
+  &__account-logout {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+
+    color: $color-green;
+    background: transparent;
+
+    font-family: $font-body;
+    font-size: 14px;
+    font-weight: 600;
+    white-space: nowrap;
+
+    transition: color 0.25s ease;
+
+    &:hover {
+      color: $color-primary;
+    }
+
+    &:focus-visible {
+      outline: 2px solid $color-primary;
+      outline-offset: 4px;
+    }
+
+    svg {
+      display: block;
+      flex-shrink: 0;
+    }
+  }
+
+  &__account-logout {
+    cursor: pointer;
+  }
+
+  // Respect the HTML hidden attribute
+  &__account [hidden] {
+    display: none;
+  }
+}
+.favourite-toast {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 2000;
+
+  max-width: min(360px, calc(100% - 32px));
+  padding: 14px 20px;
+
+  color: $color-white;
+  background: $color-green;
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(41, 52, 43, 0.2);
+
+  font-size: 14px;
+  line-height: 1.5;
+
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(12px);
+
+  transition:
+    opacity 0.25s ease,
+    transform 0.25s ease,
+    visibility 0.25s ease;
+
+  &.is-visible {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+}
+.header__nav {
+  @media (prefers-reduced-motion: no-preference) {
+    transition:
+      opacity 0.25s ease,
+      transform 0.25s ease;
+  }
+}
+.header__search-panel[hidden] {
+  display: none;
+}
+
+/* progressbar */
+
+.reading-progress {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1001;
+
+  width: 100%;
+  height: 3px;
+
+  background: transparent;
+  overflow: hidden;
+
+  &__bar {
+    display: block;
+    width: 100%;
+    height: 100%;
+
+    background: $color-primary;
+
+    transform: scaleX(0);
+    transform-origin: left center;
+
+    transition: transform 0.1s linear;
+  }
+}

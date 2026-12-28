@@ -1,0 +1,536 @@
+@use "variables" as *;
+
+// ========================================
+// ALL RECIPES PAGE
+// ========================================
+
+.all-recipes {
+  background-color: $color-background;
+
+  // ----------------------------------------
+  // 1. PAGE HERO
+  // ----------------------------------------
+
+  &__hero {
+    padding: 85px 0 75px;
+    background-color: $color-background;
+    text-align: center;
+  }
+
+  &__eyebrow {
+    display: inline-block;
+    margin-bottom: 18px;
+    color: $color-primary;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+  &__results-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 28px;
+    width: 100%;
+
+    p {
+      margin: 0;
+      /* color: $color-green;
+      font-family: $font-heading;
+      font-size: 22px;
+      font-weight: 600; */
+    }
+  }
+
+  &__hero h1 {
+    margin-bottom: 20px;
+    color: $color-green;
+    font-family: $font-heading;
+    font-size: clamp(38px, 5vw, 64px);
+    line-height: 1.15;
+  }
+
+  &__hero p {
+    max-width: 620px;
+    margin: 0 auto;
+    // color: $color-primary;
+    font-size: 16px;
+    line-height: 1.8;
+  }
+  &__sort {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 10px;
+    flex-shrink: 0;
+
+    label {
+      font-size: 14px;
+      font-weight: 500;
+      color: $color-text-light;
+      white-space: nowrap;
+    }
+
+    select {
+      min-width: 190px;
+      padding: 11px 38px 11px 14px;
+
+      border: 1px solid rgba($color-text, 0.18);
+      border-radius: 8px;
+
+      background-color: $color-white;
+      color: $color-text;
+
+      font-family: $font-body;
+
+      font-size: 14px;
+      font-weight: 500;
+
+      cursor: pointer;
+      outline: none;
+
+      transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+
+      &:hover {
+        border-color: $color-primary;
+      }
+
+      &:focus-visible {
+        border-color: $color-green;
+        box-shadow: 0 0 0 3px rgba($color-green, 0.12);
+      }
+    }
+  }
+  // ----------------------------------------
+  // 2. MAIN CONTENT LAYOUT
+  // ----------------------------------------
+
+  &__content {
+    display: grid;
+    grid-template-columns: 270px minmax(0, 1fr);
+    align-items: start;
+    gap: 30px;
+    padding: 60px 0 90px;
+  }
+
+  // ----------------------------------------
+  // 3. LEFT SIDEBAR
+  // ----------------------------------------
+
+  &__sidebar {
+    position: sticky;
+    top: 120px;
+    padding: 28px 24px;
+    background-color: #fff;
+    border: 1px solid rgba(50, 70, 50, 0.09);
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(30, 40, 30, 0.04);
+
+    h2 {
+      margin-bottom: 25px;
+      color: $color-green;
+      font-family: $font-heading;
+      font-size: 25px;
+      line-height: 1.3;
+    }
+  }
+
+  // ----------------------------------------
+  // 4. SEARCH FORM
+  // ----------------------------------------
+
+  &__search {
+    label {
+      display: block;
+      margin-bottom: 10px;
+      color: $color-text;
+      font-size: 13px;
+      font-weight: 600;
+    }
+  }
+
+  &__search-field {
+    display: flex;
+    width: 100%;
+    border: 1px solid rgba(50, 70, 50, 0.2);
+    border-radius: 7px;
+    background-color: #fff;
+
+    &:focus-within {
+      border-color: $color-primary;
+      box-shadow: 0 0 0 3px rgba(190, 105, 55, 0.12);
+    }
+
+    input {
+      width: 100%;
+      min-width: 0;
+      padding: 14px;
+      border: none;
+      outline: none;
+      background: transparent;
+      color: $color-text;
+      font: inherit;
+      font-size: 14px;
+
+      &::placeholder {
+        color: #999;
+      }
+    }
+
+    button {
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      width: 46px;
+      height: 46px;
+      border: none;
+      background-color: $color-green;
+      color: #fff;
+      cursor: pointer;
+      font-size: 25px;
+      transition: background-color 0.2s ease;
+
+      &:hover {
+        background-color: $color-primary;
+      }
+
+      &:focus-visible {
+        outline: 3px solid $color-primary;
+        outline-offset: -3px;
+      }
+    }
+  }
+
+  // ----------------------------------------
+  // 5. RECIPE RESULTS
+  // ----------------------------------------
+
+  &__results {
+    min-width: 0;
+  }
+
+  // ----------------------------------------
+  // 6. LOAD MORE BUTTON
+  // ----------------------------------------
+  &__load-more {
+    display: flex;
+    justify-content: center;
+    margin-top: 55px;
+
+    button {
+      min-width: 190px;
+      padding: 15px 30px;
+      border: 1px solid $color-primary;
+      border-radius: 50px;
+      background-color:$color-primary;
+      color: #fff;
+      cursor: pointer;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      transition:
+        background-color 0.25s ease,
+        color 0.25s ease,
+        transform 0.25s ease;
+
+      &:hover {
+        background-color: $color-primary-dark;
+        border-color: $color-primary-dark;
+        color: $color-white;
+        transform: translateY(-2px);
+      }
+
+      &:focus-visible {
+        outline: 3px solid $color-primary;
+        outline-offset: 4px;
+      }
+    }
+  }
+  &__filter {
+    margin-top: 30px;
+  }
+
+  &__filter-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 14px 0;
+    border: none;
+    border-bottom: 1px solid rgba(50, 70, 50, 0.15);
+    background: transparent;
+    color: $color-green;
+    font-size: 15px;
+    font-weight: 600;
+    text-align: left;
+    cursor: pointer;
+
+    .filter-arrow {
+      width: 9px;
+      height: 9px;
+      border-right: 1.8px solid currentColor;
+      border-bottom: 1.8px solid currentColor;
+      transform: rotate(45deg);
+      transition: transform 0.3s ease;
+      flex-shrink: 0;
+      margin-right: 4px;
+    }
+
+    &[aria-expanded="true"] .filter-arrow {
+      transform: rotate(225deg);
+    }
+  }
+
+  &__filter-options {
+    padding: 18px 0 5px;
+  }
+}
+.category-option {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 9px 0;
+  color: $color-text;
+  font-size: 14px;
+  line-height: 1.4;
+  cursor: pointer;
+  transition: color 0.2s ease;
+
+  &:hover {
+    color: $color-green;
+  }
+
+  input[type="checkbox"] {
+    appearance: none;
+    -webkit-appearance: none;
+
+    display: grid;
+    place-content: center;
+    flex-shrink: 0;
+
+    width: 18px;
+    height: 18px;
+    margin: 0;
+
+    border: 1.5px solid #b9bdb5;
+    border-radius: 4px;
+    background-color: #fff;
+
+    cursor: pointer;
+    transition:
+      background-color 0.2s ease,
+      border-color 0.2s ease,
+      box-shadow 0.2s ease;
+
+    &::before {
+      content: "";
+      width: 9px;
+      height: 5px;
+      border-left: 2px solid #fff;
+      border-bottom: 2px solid #fff;
+      transform: rotate(-45deg) scale(0);
+      transition: transform 0.15s ease;
+    }
+
+    &:checked {
+      border-color: $color-green;
+      background-color: $color-green;
+
+      &::before {
+        transform: rotate(-45deg) scale(1);
+      }
+    }
+
+    &:focus-visible {
+      outline: 3px solid rgba(190, 105, 55, 0.25);
+      outline-offset: 3px;
+    }
+  }
+}
+
+.recipe-empty-state {
+  grid-column: 1 / -1;
+  width: 100%;
+  min-height: 350px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+  min-height: 360px;
+  padding: 45px 25px;
+  background: #fff;
+  border: 1px solid rgba(50, 70, 50, 0.09);
+  border-radius: 12px;
+  text-align: center;
+
+  &__icon {
+    display: grid;
+    place-items: center;
+    width: 65px;
+    height: 65px;
+    margin-bottom: 22px;
+    border-radius: 50%;
+    background: rgba(190, 105, 55, 0.1);
+    color: $color-primary;
+    font-size: 35px;
+  }
+
+  h2 {
+    margin-bottom: 12px;
+    color: $color-green;
+    font-family: $font-heading;
+    font-size: 30px;
+  }
+
+  p {
+    max-width: 430px;
+    margin-bottom: 25px;
+    color: $color-text;
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  &__button {
+    padding: 13px 25px;
+    border: 1px solid $color-green;
+    border-radius: 5px;
+    background: $color-green;
+    color: #fff;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition:
+      background-color 0.25s ease,
+      color 0.25s ease;
+
+    &:hover {
+      background: transparent;
+      color: $color-green;
+    }
+  }
+}
+#all-recipes-container {
+  width: 100%;
+  min-width: 0;
+}
+.clear-category-filters {
+  display: block;
+  margin: 14px 0 4px auto;
+  padding: 6px 0;
+
+  border: none;
+  background: transparent;
+
+  color: #a64b2a;
+  font-size: 13px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  &:hover {
+    text-decoration: underline;
+  }
+
+  &:focus-visible {
+    outline: 2px solid #a64b2a;
+    outline-offset: 4px;
+  }
+}
+// ========================================
+// TABLET
+// ========================================
+
+@media (max-width: 900px) {
+  .all-recipes {
+    &__hero {
+      padding: 70px 0 60px;
+    }
+
+    &__content {
+      grid-template-columns: 220px minmax(0, 1fr);
+      gap: 30px;
+      padding: 45px 0 70px;
+    }
+
+    &__sidebar {
+      top: 100px;
+      padding: 22px 18px;
+    }
+
+    &__sidebar h2 {
+      font-size: 22px;
+    }
+  }
+}
+
+// ========================================
+// MOBILE
+// ========================================
+
+@media (max-width: 650px) {
+  .all-recipes {
+    &__hero {
+      padding: 55px 0 45px;
+    }
+
+    &__eyebrow {
+      font-size: 11px;
+    }
+    &__results-header {
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 14px;
+
+      p {
+        font-size: 19px;
+      }
+    }
+     &__sort {
+    width: 100%;
+    // justify-content: space-between;
+
+    select {
+      flex: 1;
+      max-width: 220px;
+    }
+  }
+    &__hero h1 {
+      font-size: 38px;
+    }
+
+    &__hero p {
+      font-size: 14px;
+    }
+
+    &__content {
+      grid-template-columns: 1fr;
+      gap: 30px;
+      padding: 35px 0 55px;
+    }
+
+    &__sidebar {
+      position: static;
+      padding: 22px;
+    }
+
+    &__sidebar h2 {
+      margin-bottom: 18px;
+      font-size: 23px;
+    }
+
+    &__load-more {
+      margin-top: 35px;
+
+      button {
+        width: 100%;
+        max-width: 280px;
+      }
+    }
+  }
+}

@@ -1,0 +1,98 @@
+<footer class="footer">
+  <div class="container">
+    <div class="footer__main">
+      <!-- Brand -->
+      <div class="footer__brand">
+        <a href="../index.html" class="footer__logo" aria-label="Savorly home">
+          savorly<span>.</span>
+        </a>
+
+        <p class="footer__description">
+          Discover beautiful recipes, explore new flavours and bring more joy to
+          your everyday cooking.
+        </p>
+      </div>
+
+      <!-- Explore Links -->
+      <div class="footer__column">
+        <h2 class="footer__heading">Explore</h2>
+
+        <ul class="footer__links">
+          <li>
+            <a href="../index.html#home" class="header__link">Home</a>
+          </li>
+          <li>
+            <a href="../index.html#recipes" class="header__link">Recipes</a>
+          </li>
+          <li>
+            <a href="../index.html#categories" class="header__link"
+              >Categories</a
+            >
+          </li>
+          <li>
+            <a href="../index.html#about" class="header__link">About</a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Connect Links -->
+      <div class="footer__column">
+        <h2 class="footer__heading">Connect</h2>
+
+        <ul class="footer__links">
+          <li><a href="#newsletter">Newsletter</a></li>
+          <li><a href="mailto:hello@savorly.com">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <!-- Social Links -->
+      <div class="footer__column">
+        <h2 class="footer__heading">Follow Along</h2>
+
+        <ul class="footer__links">
+          <li>
+            <a
+              href="https://www.instagram.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Instagram</a
+            >
+          </li>
+          <li>
+            <a
+              href="https://www.pinterest.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Pinterest</a
+            >
+          </li>
+          <li>
+            <a
+              href="https://www.facebook.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Facebook</a
+            >
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Footer Bottom -->
+    <div class="footer__bottom">
+      <p class="footer__copyright">
+        © <span id="copyright-year">2026</span> Savorly. All rights reserved.
+      </p>
+
+      <p class="footer__tagline">Made with love for the love of food.</p>
+    </div>
+  </div>
+</footer>
+<button
+  class="back-to-top"
+  type="button"
+  aria-label="Back to top"
+  hidden
+>
+  <span aria-hidden="true">↑</span>
+</button>

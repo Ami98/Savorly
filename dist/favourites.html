@@ -1,0 +1,81 @@
+<!DOCTYPE html><html lang="en"><head><script type="importmap">{"imports":{"16sQm":"/chocolate-brownies.aa662ce8.jpg","1cenE":"/greek-salad.e475c549.jpg","292Js":"/footer.4e64e855.txt","3X6p9":"/mango-smoothie.a788accf.jpg","3dtpK":"/garlic-butter-noodles.47b6554b.jpg","4tvke":"/creamy-mushroom-risotto.35c76906.jpg","5W9Z8":"/paneer-butter-masala.bac211a7.jpg","5xwCe":"/banana-oat-cookies.ac75a54a.jpg","6cPlq":"/vegetable-fried-rice.e3e5d448.jpg","881Fq":"/strawberry-cheesecake.5c12e507.jpg","8fyWi":"/creamy-garlic-mushroom-pasta.f59fe961.jpg","8iKgL":"/chickpea-buddha-bowl.8f010867.jpg","b79Z3":"/fresh-avocado-toast.97fbb337.jpg","dEyjq":"/margherita-pizza.1acb9187.jpg","drnif":"/roasted-vegetable-bowl.9104e7b0.jpg","ezf46":"/lemon-herb-grilled-chicken.b85a2fb6.jpg","flGqe":"/classic-pancakes.0c232cdc.jpg","iGvOB":"/creamy-tomato-soup.fdef5d08.jpg","j44Zj":"/masala-dosa.99a5bd44.jpg","lN0gM":"/header.0319643d.txt","lTPsM":"/vegetable-sandwich.5a09fb5a.jpg","lbOKF":"/greek-yogurt.c4a0aa4e.jpg"}}</script><script type="module" src="/recipes.3052eed7.js"></script>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Explore your saved favourite recipes and find inspiration for your next delicious meal.">
+
+    <meta name="theme-color" content="#f8f5ef">
+
+    <title>My Favourite Recipes | Savorly</title>
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="/Savorly.c52227f7.css">
+
+    <!-- JavaScript -->
+    <!-- <script type="module" src="./js/script.js"></script> -->
+    <script type="module" src="/favourites.1bd9131c.js"></script>
+  </head>
+
+  <body>
+    <!-- =========================
+                HEADER
+    ========================== -->
+    <!-- Reusable header -->
+    <div id="header-container"></div>
+
+    <main class="favourites-page">
+      <section class="favourites-page__intro">
+        <div class="container">
+          <div class="favourites-page__header">
+            <div class="favourites-page__top">
+              <p class="favourites-page__eyebrow">YOUR RECIPE BOX</p>
+
+              <span class="favourites-page__badge">
+                <span aria-hidden="true">♥</span>
+                <span id="favourites-count" aria-live="polite"></span>
+              </span>
+            </div>
+
+            <h1 class="favourites-page__title">
+              A collection of
+              <span>good taste.</span>
+            </h1>
+
+            <p class="favourites-page__description">
+              The recipes you love, all in one place. Come back whenever you're
+              ready to cook something wonderful.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="favourites-page__results">
+        <div class="container">
+          <div class="featured-recipes__grid" id="favourites-container"></div>
+        </div>
+      </section>
+      <!-- Quick View Modal -->
+      <div class="quick-view-modal" id="quick-view-modal" aria-hidden="true" hidden="">
+        <div class="quick-view-modal__overlay" data-close-modal=""></div>
+
+        <div class="quick-view-modal__content" role="dialog" aria-modal="true" aria-labelledby="quick-view-title" tabindex="-1">
+          <button type="button" class="quick-view-modal__close" aria-label="Close quick view" data-close-modal="">
+            ×
+          </button>
+
+          <div id="quick-view-content">
+            <!-- Recipe details will be inserted here using JavaScript -->
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- =========================
+        FOOTER SECTION
+    ========================== -->
+    <!-- Reusable footer will be inserted here -->
+    <div id="footer-container"></div>
+  
+
+</body></html>

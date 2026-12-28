@@ -1,0 +1,136 @@
+@use "variables" as *;
+
+.footer {
+  padding-top: 75px;
+  background: #263b2d;
+  color: $color-white;
+
+  &__main {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr;
+    gap: 45px;
+    padding-bottom: 60px;
+  }
+
+  // Brand
+  &__brand {
+    max-width: 300px;
+  }
+
+  &__logo {
+    display: inline-block;
+    font-family: $font-heading;
+    font-size: 36px;
+    font-weight: bold;
+    letter-spacing: -1.5px;
+    color: $color-white;
+
+    span {
+      color: #d58a63;
+    }
+
+    &:focus-visible {
+      outline: 2px solid #e5b58f;
+      outline-offset: 5px;
+    }
+  }
+
+  &__description {
+    margin-top: 18px;
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 14px;
+    line-height: 1.9;
+  }
+
+  // Footer columns
+  &__heading {
+    margin-bottom: 22px;
+    font-family: $font-heading;
+    font-size: 19px;
+    font-weight: 600;
+    color: $color-white;
+  }
+
+  &__links {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    list-style: none;
+
+    a {
+      display: inline-block;
+      color: rgba(255, 255, 255, 0.7);
+      font-size: 14px;
+      transition:
+        color 0.3s ease,
+        transform 0.3s ease;
+
+      &:hover {
+        color: #e5b58f;
+        transform: translateX(4px);
+      }
+
+      &:focus-visible {
+        outline: 2px solid #e5b58f;
+        outline-offset: 4px;
+      }
+    }
+  }
+
+  // Bottom area
+  &__bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+
+    padding-block: 25px;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+  }
+
+  &__copyright,
+  &__tagline {
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 12px;
+  }
+}
+
+.back-to-top {
+  position: fixed;
+  right: 30px;
+  bottom: 30px;
+  z-index: 999;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 48px;
+  height: 48px;
+
+  border-radius: 50%;
+  background: $color-primary;
+  color: $color-white;
+
+  font-size: 28px;
+
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+
+  transition:
+    background 0.3s ease,
+    transform 0.3s ease;
+
+  &:hover {
+    background: $color-primary-dark;
+    transform: translateY(-4px);
+  }
+
+  &:focus-visible {
+    outline: 3px solid $color-green;
+    outline-offset: 4px;
+  }
+
+  &[hidden] {
+    display: none;
+  }
+}

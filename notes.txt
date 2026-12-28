@@ -1,0 +1,27 @@
+- create package.json: npm init -y  : Project configuration file .
+- Install Parcel and Sass: -npm install --save-dev parcel sass  
+   - after installing we can see in our folder : node_modules and package-lock.json (node_modules: Automatically created by npm.)
+-  create gitignore: echo "node_modules/" >> .gitignore 
+-You only need a bundler like Parcel if you are compiling TypeScript, JSX (React), or Sass/SCSS, or if you need to bundle third-party packages from npm.
+
+
+NOTES:
+- The underscore in _variables.scss means it's a Sass partial. We'll import it into main.scss instead of compiling it separately.
+Which tool converts SCSS into CSS? : Sass
+-Parcel responsible for : Bundling and development server
+-Why do we add width and height in HTML?
+There are three important reasons:
+
+1. Prevent layout shifts (CLS)
+
+Imagine the browser loads your webpage before the image has finished downloading.
+
+Without width and height, the browser might not know how much space to reserve for the image. When the image loads, the content can suddenly move down.
+
+This is called Cumulative Layout Shift (CLS), a Core Web Vitals metric.
+
+With width and height, the browser can reserve the required space in advance.
+
+2. Maintain the image's aspect ratio
+3. Improve loading and rendering
+The browser can calculate the image's layout space before the image finishes downloading.

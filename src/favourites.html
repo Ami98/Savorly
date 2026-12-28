@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Explore your saved favourite recipes and find inspiration for your next delicious meal."
+    />
+
+    <meta name="theme-color" content="#f8f5ef" />
+
+    <title>My Favourite Recipes | Savorly</title>
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="./sass/mainStyle.scss" />
+
+    <!-- JavaScript -->
+    <!-- <script type="module" src="./js/script.js"></script> -->
+    <script type="module" src="./js/pages/favourites-page.js"></script>
+  </head>
+
+  <body>
+    <!-- =========================
+                HEADER
+    ========================== -->
+    <!-- Reusable header -->
+    <div id="header-container"></div>
+
+    <main class="favourites-page">
+      <section class="favourites-page__intro">
+        <div class="container">
+          <div class="favourites-page__header">
+            <div class="favourites-page__top">
+              <p class="favourites-page__eyebrow">YOUR RECIPE BOX</p>
+
+              <span class="favourites-page__badge">
+                <span aria-hidden="true">♥</span>
+                <span id="favourites-count" aria-live="polite"></span>
+              </span>
+            </div>
+
+            <h1 class="favourites-page__title">
+              A collection of
+              <span>good taste.</span>
+            </h1>
+
+            <p class="favourites-page__description">
+              The recipes you love, all in one place. Come back whenever you're
+              ready to cook something wonderful.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="favourites-page__results">
+        <div class="container">
+          <div class="featured-recipes__grid" id="favourites-container"></div>
+        </div>
+      </section>
+      <!-- Quick View Modal -->
+      <div
+        class="quick-view-modal"
+        id="quick-view-modal"
+        aria-hidden="true"
+        hidden
+      >
+        <div class="quick-view-modal__overlay" data-close-modal></div>
+
+        <div
+          class="quick-view-modal__content"
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="quick-view-title"
+          tabindex="-1"
+        >
+          <button
+            type="button"
+            class="quick-view-modal__close"
+            aria-label="Close quick view"
+            data-close-modal
+          >
+            &times;
+          </button>
+
+          <div id="quick-view-content">
+            <!-- Recipe details will be inserted here using JavaScript -->
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- =========================
+        FOOTER SECTION
+    ========================== -->
+    <!-- Reusable footer will be inserted here -->
+    <div id="footer-container"></div>
+  </body>
+</html>

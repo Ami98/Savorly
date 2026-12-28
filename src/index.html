@@ -1,0 +1,414 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Discover delicious recipes, explore new flavours and find cooking inspiration with Savorly."
+    />
+    <meta name="theme-color" content="#f8f5ef" />
+    <title>Savorly | Discover Your Next Favourite Recipe</title>
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="./sass/mainStyle.scss" />
+    <!-- JavaScript -->
+    <script type="module" src="./js/pages/home-page.js"></script>
+  </head>
+
+  <body>
+    <!-- =========================
+                HEADER
+    ========================== -->
+    <!-- Reusable header will be inserted here -->
+    <div id="header-container"></div>
+
+    <!-- =========================
+       MAIN CONTENT
+  ========================== -->
+
+    <main id="home">
+      <!-- =========================
+         HERO SECTION
+    ========================== -->
+
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="container hero__inner">
+          <!-- Hero Content -->
+          <div class="hero__content">
+            <p class="hero__eyebrow">A LITTLE INSPIRATION FOR YOUR KITCHEN</p>
+
+            <h1 class="hero__title" id="hero-title">
+              <span class="hero__title-line"> Discover the joy </span>
+
+              <span class="hero__title-line">
+                of <span class="hero__title-highlight">cooking.</span>
+              </span>
+            </h1>
+
+            <p class="hero__description">
+              Explore beautiful recipes, discover new flavours and make every
+              meal memorable.
+            </p>
+
+            <a href="./recipes.html" class="hero__button">
+              Explore Recipes
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+
+          <!-- Temporary Hero Illustration -->
+          <div class="hero__visual" aria-hidden="true">
+            <div class="hero__visual-circle">
+              <span>✦</span>
+            </div>
+
+            <div class="hero__visual-content">
+              <span class="hero__visual-emoji">🍝</span>
+
+              <p>Made with love</p>
+
+              <h2>
+                Fresh flavours.<br />
+                Beautiful moments.
+              </h2>
+            </div>
+
+            <span class="hero__visual-decoration">✳</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================
+         FEATURED RECIPES SECTION
+    ========================== -->
+
+      <section
+        class="featured-recipes"
+        id="recipes"
+        aria-labelledby="recipes-title"
+      >
+        <div class="container">
+          <div class="featured-recipes__header">
+            <div>
+              <p class="featured-recipes__eyebrow">A TASTE OF INSPIRATION</p>
+
+              <h2 class="featured-recipes__title" id="recipes-title">
+                Discover something delicious
+              </h2>
+
+              <p class="featured-recipes__description">
+                Explore handpicked recipes made to bring more flavour and joy to
+                your everyday cooking.
+              </p>
+            </div>
+
+            <a href="./recipes.html" class="featured-recipes__link">
+              View all recipes <span aria-hidden="true">→</span>
+            </a>
+          </div>
+
+          <div class="recipes-search">
+            <label for="recipe-search" class="visually-hidden">
+              Search recipes
+            </label>
+
+            <input
+              type="search"
+              id="recipe-search"
+              class="recipes-search__input"
+              placeholder="Search recipes by name or category..."
+              autocomplete="off"
+            />
+          </div>
+
+          <div class="featured-recipes__grid" id="recipes-container">
+            <!-- Recipe cards will be generated using JavaScript -->
+
+            <!-- Recipe Card 1 -->
+            <!-- <article class="recipe-card">
+              <a
+                href="#recipe-1"
+                class="recipe-card__image-link"
+                aria-label="View Creamy Garlic Mushroom Pasta recipe"
+              >
+                <img
+                  src="https://placehold.co/600x450?text=Recipe+Image+1"
+                  alt="Creamy garlic mushroom pasta"
+                  class="recipe-card__image"
+                  width="600"
+                  height="450"
+                />
+              </a>
+
+              <div class="recipe-card__content">
+                <p class="recipe-card__category">PASTA</p>
+                <h3 class="recipe-card__title">
+                  <a href="#recipe-1">Creamy Garlic Mushroom Pasta</a>
+                </h3>
+                <div class="recipe-card__meta">
+                  <span>⏱ 25 min</span>
+                  <span>Easy</span>
+                </div>
+              </div>
+            </article> -->
+
+            <!-- Recipe Card 2 -->
+            <!-- <article class="recipe-card">
+              <a
+                href="#recipe-2"
+                class="recipe-card__image-link"
+                aria-label="View Fresh Avocado Toast recipe"
+              >
+                <img
+                  src="https://placehold.co/600x450?text=Recipe+Image+2"
+                  alt="Fresh avocado toast with poached egg"
+                  class="recipe-card__image"
+                  width="600"
+                  height="450"
+                />
+              </a>
+
+              <div class="recipe-card__content">
+                <p class="recipe-card__category">BREAKFAST</p>
+                <h3 class="recipe-card__title">
+                  <a href="#recipe-2">Fresh Avocado Toast</a>
+                </h3>
+                <div class="recipe-card__meta">
+                  <span>⏱ 15 min</span>
+                  <span>Easy</span>
+                </div>
+              </div>
+            </article> -->
+
+            <!-- Recipe Card 3 -->
+            <!-- <article class="recipe-card">
+              <a
+                href="#recipe-3"
+                class="recipe-card__image-link"
+                aria-label="View Roasted Vegetable Bowl recipe"
+              >
+                <img
+                  src="https://placehold.co/600x450?text=Recipe+Image+3"
+                  alt="Roasted vegetables served in a healthy bowl"
+                  class="recipe-card__image"
+                  width="600"
+                  height="450"
+                />
+              </a>
+
+              <div class="recipe-card__content">
+                <p class="recipe-card__category">HEALTHY</p>
+                <h3 class="recipe-card__title">
+                  <a href="#recipe-3">Roasted Vegetable Bowl</a>
+                </h3>
+                <div class="recipe-card__meta">
+                  <span>⏱ 30 min</span>
+                  <span>Easy</span>
+                </div>
+              </div>
+            </article> -->
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================
+         RECIPE CATEGORIES SECTION
+    ========================== -->
+
+      <section
+        class="categories"
+        id="categories"
+        aria-labelledby="categories-title"
+      >
+        <div class="container">
+          <div class="categories__header">
+            <p class="categories__eyebrow">FIND YOUR INSPIRATION</p>
+
+            <h2 class="categories__title" id="categories-title">
+              Explore by category
+            </h2>
+
+            <p class="categories__description">
+              Whatever you're craving, find the perfect recipe for every moment
+              and every occasion.
+            </p>
+          </div>
+
+          <div class="categories__slider">
+            <button
+              type="button"
+              class="categories__arrow categories__arrow--prev"
+              id="categories-prev"
+              aria-label="Scroll to previous categories"
+              disabled
+            >
+              ←
+            </button>
+
+            <div
+              class="categories__grid"
+              id="categories-container"
+              aria-label="Recipe categories"
+            >
+              <!-- Category cards will be generated dynamically using JavaScript -->
+            </div>
+
+            <button
+              type="button"
+              class="categories__arrow categories__arrow--next"
+              id="categories-next"
+              aria-label="Scroll to next categories"
+            >
+              →
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================
+         ABOUT SAVORLY SECTION
+    ========================== -->
+
+      <section class="about" id="about" aria-labelledby="about-title">
+        <div class="container about__inner">
+          <!-- About Image -->
+          <div class="about__visual">
+            <img
+              src="../src/images/about_Sec.jpg"
+              alt="Fresh ingredients prepared for home cooking"
+              class="about__image"
+              width="700"
+              height="800"
+              loading="lazy"
+            />
+
+            <div class="about__image-note">
+              <span aria-hidden="true">✳</span>
+              <p>Made for the love of food</p>
+            </div>
+          </div>
+
+          <!-- About Content -->
+          <div class="about__content">
+            <p class="about__eyebrow">OUR STORY</p>
+
+            <h2 class="about__title" id="about-title">
+              Bringing more joy to your everyday cooking.
+            </h2>
+
+            <p class="about__description">
+              At Savorly, we believe great food is about more than just
+              ingredients. It's about discovering new flavours, creating special
+              moments and enjoying the little things that make every meal
+              memorable.
+            </p>
+
+            <p class="about__description">
+              Whether you're trying something new or preparing a familiar
+              favourite, we're here to inspire your next delicious creation.
+            </p>
+
+            <a href="./recipes.html" class="about__button">
+              Explore Our Recipes
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================
+          NEWSLETTER SECTION
+    ========================== -->
+
+      <section
+        class="newsletter"
+        id="newsletter"
+        aria-labelledby="newsletter-title"
+      >
+        <div class="container">
+          <div class="newsletter__content">
+            <p class="newsletter__eyebrow">A LITTLE SOMETHING DELICIOUS</p>
+
+            <h2 class="newsletter__title" id="newsletter-title">
+              Good food. Great inspiration.
+            </h2>
+
+            <p class="newsletter__description">
+              Get delicious recipes, fresh ideas and a little kitchen
+              inspiration delivered straight to your inbox.
+            </p>
+
+            <form class="newsletter__form" id="newsletter-form">
+              <div class="newsletter__field">
+                <label class="visually-hidden" for="newsletter-email">
+                  Your email address
+                </label>
+
+                <input
+                  type="email"
+                  id="newsletter-email"
+                  name="email"
+                  placeholder="Enter your email address"
+                  autocomplete="email"
+                  required
+                />
+              </div>
+
+              <button type="submit" class="newsletter__button">
+                Subscribe
+                <span aria-hidden="true">→</span>
+              </button>
+            </form>
+
+            <p class="newsletter__note">
+              No spam, just something delicious. Unsubscribe anytime.
+            </p>
+
+            <p
+              class="newsletter__message"
+              id="newsletter-message"
+              aria-live="polite"
+            ></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Quick View Modal -->
+      <div
+        class="quick-view-modal"
+        id="quick-view-modal"
+        aria-hidden="true"
+        hidden
+      >
+        <div class="quick-view-modal__overlay" data-close-modal></div>
+
+        <div
+          class="quick-view-modal__content"
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="quick-view-title"
+          tabindex="-1"
+        >
+          <button
+            type="button"
+            class="quick-view-modal__close"
+            aria-label="Close quick view"
+            data-close-modal
+          >
+            &times;
+          </button>
+
+          <div id="quick-view-content">
+            <!-- Recipe details will be inserted here using JavaScript -->
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- =========================
+        FOOTER SECTION
+    ========================== -->
+    <!-- Reusable footer will be inserted here -->
+    <div id="footer-container"></div>
+  </body>
+</html>

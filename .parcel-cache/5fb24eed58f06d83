@@ -1,0 +1,265 @@
+<header class="header">
+
+  <!-- Reading Progress Bar -->
+  <div
+    class="reading-progress"
+    id="reading-progress"
+    role="progressbar"
+    aria-label="Page reading progress"
+    aria-valuemin="0"
+    aria-valuemax="100"
+    aria-valuenow="0"
+  >
+    <span
+      class="reading-progress__bar"
+      id="reading-progress-bar"
+    ></span>
+  </div>
+
+  <div class="container header__inner">
+    <!-- Logo -->
+    <a href="../index.html" class="header__logo"> savorly<span>.</span> </a>
+
+    <!-- Navigation -->
+    <nav class="header__nav" id="primary-navigation">
+      <a href="./index.html#home" class="header__link">Home</a>
+      <a href="./index.html#recipes" class="header__link">Recipes</a>
+      <a href="./index.html#categories" class="header__link">Categories</a>
+      <a href="./index.html#about" class="header__link">About</a>
+      <a href="./recipes.html" class="header__mobile-button">
+        Browse Recipes →
+      </a>
+    </nav>
+
+    <!-- Header actions -->
+    <div class="header__actions">
+      <button
+        class="header__search-toggle"
+        type="button"
+        aria-label="Open recipe search"
+        aria-expanded="false"
+        aria-controls="header-search-panel"
+      >
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="21"
+          height="21"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <circle cx="11" cy="11" r="8"></circle>
+          <path d="m21 21-4.35-4.35"></path>
+        </svg>
+      </button>
+
+       <!-- Favourite button -->
+        <div class="header__favourites-wrap">
+
+  <a
+    href="./favourites.html"
+    class="header__favourites"
+    aria-label="View favourite recipes"
+    
+  >
+  <svg
+    xmlns="http://www.w3.org/2000/svg"
+    width="19"
+    height="21"
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="currentColor"
+    stroke-width="1.8"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    aria-hidden="true"
+  >
+    <path
+      d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z"
+    />
+  </svg>
+
+   <span
+      class="header__favourites-count"
+      id="header-favourites-count"
+    >0</span>
+  </a>
+
+  <!-- Favourite preview -->
+  <div
+    class="header__favourites-dropdown"
+    id="header-favourites-dropdown"
+  >
+    <div class="header__favourites-dropdown-inner">
+      <div class="header__favourites-dropdown-heading">
+        <h3>Your Recipe Box</h3>
+        <span id="favourites-preview-count">0 saved</span>
+      </div>
+
+      <div
+        class="header__favourites-list"
+        id="header-favourites-list"
+      ></div>
+
+      <a
+        href="./favourites.html"
+        class="header__favourites-view-all"
+      >
+        View All Favourites →
+      </a>
+    </div>
+  </div>
+
+</div>
+
+         <!-- Account actions -->
+<div class="header__account" id="header-account">
+
+  <!-- Visible when logged out -->
+  <a
+    href="./login.html"
+    class="header__account-login"
+    id="header-login"
+  >
+    Login
+  </a>
+
+  <!-- Visible when logged in -->
+  <a
+    href="./my-account.html"
+    class="header__account-link"
+    id="header-my-account"
+    hidden
+  >
+    My Account
+  </a>
+
+  <button
+    type="button"
+    class="header__account-logout"
+    id="header-logout"
+    hidden
+  >
+    Logout
+  </button>
+
+</div>
+
+<!-- Browse Recipes -->
+<a href="./recipes.html" class="header__button">
+  Browse Recipes <span aria-hidden="true">→</span>
+</a><!-- Account actions -->
+<div class="header__account" id="header-account">
+
+  <!-- Visible when logged out -->
+  <a
+    href="./login.html"
+    class="header__account-login"
+    id="header-login"
+  >
+    Login
+  </a>
+
+  <!-- Visible when logged in -->
+  <a
+    href="./my-account.html"
+    class="header__account-link"
+    id="header-my-account"
+    hidden
+  >
+    My Account
+  </a>
+
+  <button
+    type="button"
+    class="header__account-logout"
+    id="header-logout"
+    hidden
+  >
+    Logout
+  </button>
+
+</div>
+
+<!-- Account actions -->
+<div class="header__account" id="header-account">
+
+  <!-- Visible when logged out -->
+  <a
+    href="./login.html"
+    class="header__account-login"
+    id="header-login"
+  >
+    Login
+  </a>
+
+  <!-- Visible when logged in -->
+  <a
+    href="./my-account.html"
+    class="header__account-link"
+    id="header-my-account"
+    hidden
+  >
+    My Account
+  </a>
+
+  <button
+    type="button"
+    class="header__account-logout"
+    id="header-logout"
+    hidden
+  >
+    Logout
+  </button>
+
+</div>
+
+<!-- Browse Recipes -->
+<a href="./recipes.html" class="header__button">
+  Browse Recipes <span aria-hidden="true">→</span>
+</a>
+    </div>
+
+    <!-- Mobile menu -->
+    <button
+      class="header__menu-toggle"
+      type="button"
+      aria-label="Open navigation menu"
+      aria-expanded="false"
+      aria-controls="primary-navigation"
+    >
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </div>
+
+  <!-- Search panel -->
+  <div class="header__search-panel" id="header-search-panel" hidden>
+    <div class="container">
+      <form class="header__search-form" action="../search.html" method="GET">
+        <label for="header-search-input" class="visually-hidden">
+          Search recipes
+        </label>
+
+        <input
+          type="search"
+          id="header-search-input"
+          class="header__search-input"
+          name="s"
+          placeholder="Search delicious recipes..."
+          autocomplete="off"
+        />
+
+        <button type="submit" class="header__search-submit">
+          Search Recipes
+        </button>
+      </form>
+    </div>
+  </div>
+  <div  class="favourite-toast" id="favourite-toast" role="status" aria-live="polite" aria-atomic="true"></div>
+</header>

@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Manage your Savorly account and explore your favourite recipes."
+    />
+
+    <meta name="theme-color" content="#f8f5ef" />
+
+    <title>My Account | Savorly</title>
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="./sass/mainStyle.scss" />
+
+    <!-- JavaScript -->
+    <script type="module" src="./js/pages/my-account-page.js"></script>
+  </head>
+
+  <body>
+    <!-- Shared Header -->
+    <div id="header-container"></div>
+
+    <main class="my-account-page">
+      <!-- Account Introduction -->
+      <section class="my-account-page__intro">
+        <div class="container">
+          <p class="my-account-page__eyebrow">YOUR SAVORLY SPACE</p>
+
+          <h1 class="my-account-page__title">
+            Welcome back,
+            <span id="account-user-name">there</span>.
+          </h1>
+
+          <p class="my-account-page__description">
+            Your personal space for keeping track of the recipes and flavours
+            you love.
+          </p>
+        </div>
+      </section>
+
+      <!-- Account Dashboard -->
+      <section class="my-account-page__content">
+        <div class="container">
+          <!-- User Profile -->
+          <div class="my-account-page__profile">
+            <div class="my-account-page__avatar" aria-hidden="true">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="32"
+                height="32"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <circle cx="12" cy="8" r="4" />
+                <path d="M5 21v-2a7 7 0 0 1 14 0v2" />
+              </svg>
+            </div>
+
+            <div class="my-account-page__profile-info">
+              <h2 id="account-profile-name">Your Name</h2>
+              <p id="account-profile-email">your@email.com</p>
+            </div>
+          </div>
+
+          <!-- Account Actions -->
+          <div class="my-account-page__cards">
+            <!-- Favourite Recipes -->
+            <a href="./favourites.html" class="my-account-page__card">
+              <span class="my-account-page__card-icon" aria-hidden="true">
+                ♥
+              </span>
+
+              <span class="my-account-page__card-content">
+                <strong>My Favourite Recipes</strong>
+                <span>Explore the recipes you've saved.</span>
+              </span>
+
+              <span class="my-account-page__card-arrow" aria-hidden="true">
+                →
+              </span>
+            </a>
+
+            <!-- Account Information -->
+            <div class="my-account-page__card">
+              <span class="my-account-page__card-icon" aria-hidden="true">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="23"
+                  height="23"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <circle cx="12" cy="8" r="4" />
+                  <path d="M5 21v-2a7 7 0 0 1 14 0v2" />
+                </svg>
+              </span>
+
+              <span class="my-account-page__card-content">
+                <strong>Account Information</strong>
+                <span>View your account details.</span>
+              </span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Shared Footer -->
+    <div id="footer-container"></div>
+  </body>
+</html>

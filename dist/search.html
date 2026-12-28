@@ -1,0 +1,84 @@
+<!DOCTYPE html><html lang="en"><head><script type="importmap">{"imports":{"16sQm":"/chocolate-brownies.aa662ce8.jpg","1cenE":"/greek-salad.e475c549.jpg","292Js":"/footer.4e64e855.txt","3X6p9":"/mango-smoothie.a788accf.jpg","3dtpK":"/garlic-butter-noodles.47b6554b.jpg","4tvke":"/creamy-mushroom-risotto.35c76906.jpg","5W9Z8":"/paneer-butter-masala.bac211a7.jpg","5xwCe":"/banana-oat-cookies.ac75a54a.jpg","6cPlq":"/vegetable-fried-rice.e3e5d448.jpg","881Fq":"/strawberry-cheesecake.5c12e507.jpg","8fyWi":"/creamy-garlic-mushroom-pasta.f59fe961.jpg","8iKgL":"/chickpea-buddha-bowl.8f010867.jpg","b79Z3":"/fresh-avocado-toast.97fbb337.jpg","dEyjq":"/margherita-pizza.1acb9187.jpg","drnif":"/roasted-vegetable-bowl.9104e7b0.jpg","ezf46":"/lemon-herb-grilled-chicken.b85a2fb6.jpg","flGqe":"/classic-pancakes.0c232cdc.jpg","iGvOB":"/creamy-tomato-soup.fdef5d08.jpg","j44Zj":"/masala-dosa.99a5bd44.jpg","lN0gM":"/header.0319643d.txt","lTPsM":"/vegetable-sandwich.5a09fb5a.jpg","lbOKF":"/greek-yogurt.c4a0aa4e.jpg"}}</script><script type="module" src="/recipes.3052eed7.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Discover delicious recipes on Savorly. Find inspiration for your next meal.">
+
+    <title>Search Recipes | Savorly</title>
+
+    <link rel="stylesheet" href="/Savorly.c52227f7.css">
+    <!-- <script type="module" src="./js/search-page.js"></script> -->
+    <script type="module" src="/search.5e3bd97b.js"></script>
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <!-- =========================
+                HEADER
+    ========================== -->
+    <!-- Reusable header will be inserted here -->
+    <div id="header-container"></div>
+
+    <!-- MAIN CONTENT -->
+    <main class="search-page">
+      <!-- SEARCH INTRODUCTION -->
+      <section class="search-page__intro">
+        <div class="container">
+          <div class="search-page__header">
+            <p class="search-page__eyebrow">A WORLD OF FLAVOUR AWAITS</p>
+
+            <h1 class="search-page__title">
+              Find Something <span>Delicious.</span>
+            </h1>
+
+            <p class="search-page__description" id="search-description">
+             Explore recipes in your selected categories.
+            </p>
+            <div class="search-page__categories" id="search-categories" aria-label="Selected recipe categories"></div>
+            <div class="search-page__meta">
+              <p class="search-page__count" id="search-results-count" aria-live="polite"></p>
+
+              <a href="/index.html#recipes" class="search-page__clear">
+                Clear Search <span aria-hidden="true">×</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SEARCH RESULTS -->
+      <section class="search-page__results">
+        <div class="container">
+          <div class="featured-recipes__grid" id="search-results-container" aria-live="polite"></div>
+          <div class="search-load-more">
+            <button type="button" id="load-more-btn" class="search-load-more__button">
+              Load More
+              <span aria-hidden="true">↓</span>
+            </button>
+          </div>
+        </div>
+      </section>
+      <!-- Quick View Modal -->
+        <div class="quick-view-modal" id="quick-view-modal" aria-hidden="true" hidden="">
+          <div class="quick-view-modal__overlay" data-close-modal=""></div>
+
+          <div class="quick-view-modal__content" role="dialog" aria-modal="true" aria-labelledby="quick-view-title" tabindex="-1">
+            <button type="button" class="quick-view-modal__close" aria-label="Close quick view" data-close-modal="">
+              ×
+            </button>
+
+            <div id="quick-view-content">
+              <!-- Recipe details will be inserted here using JavaScript -->
+            </div>
+          </div>
+        </div>
+    </main>
+
+    <!-- =========================
+        FOOTER SECTION
+    ========================== -->
+    <!-- Reusable footer will be inserted here -->
+    <div id="footer-container"></div>
+  
+
+</body></html>
